@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Learning Hub</title>
+
+    <style>
+        /* General Styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f9fc;
+            color: #102c4c;
+        }
+
+        /* Header */
+        header {
+            background-color: #104777;
+            color: white;
+            padding: 20px 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #a8dcff;
+        }
+
+        /* Background Image Section */
+        .hero {
+            margin: 20px;
+            padding: 45px;
+            min-height: 300px;
+            border-radius: 10px;
+
+            background-image:
+                linear-gradient(
+                    to right,
+                    rgba(216,239,255,0.98) 0%,
+                    rgba(216,239,255,0.9) 35%,
+                    rgba(216,239,255,0.1) 100%
+                ),
+                url("study.jpeg");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: #073b69;
+            margin-top: 0;
+        }
+
+        .hero p {
+            font-size: 19px;
+            max-width: 480px;
+            line-height: 1.5;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #0866d9;
+            color: white;
+            padding: 14px 30px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #034d9e;
+        }
+
+        /* Features and Video */
+        .content {
+            display: flex;
+            gap: 40px;
+            margin: 30px 5%;
+        }
+
+        .features,
+        .video-section {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .content h2,
+        .students h2 {
+            font-size: 28px;
+            color: #082e55;
+        }
+
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .features li {
+            font-size: 20px;
+            margin: 25px 0;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 8px;
+            background-color: #102c4c;
+        }
+
+        /* Student Information Table */
+        .students {
+            margin: 35px 5%;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid #c7e2ee;
+            padding: 13px;
+        }
+
+        th {
+            background-color: #d4edff;
+            color: #103d64;
+        }
+
+        td {
+            background-color: white;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #104777;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 700px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                padding: 25px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>🎓 Student Learning Hub</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+
+        <h1>
+            Learn Today<br>
+            Build Your Future
+        </h1>
+
+        <p>
+            We provide online courses, career guidance
+            and support to help you grow.
+        </p>
+
+        <a href="#courses" class="btn">
+            Explore Courses
+        </a>
+
+    </section>
+
+    <!-- Features and Video Section -->
+    <section class="content" id="about">
+
+        <div class="features" id="courses">
+            <h2>Our Features</h2>
+
+            <ul>
+                <li>🎓 Online Courses</li>
+                <li>👥 Student Support</li>
+                <li>📊 Career Guidance</li>
+                <li>🌱 Modern Environment</li>
+            </ul>
+        <div>
+<div class="video-section">
+    <h2>Watch Our Video</h2>
+
+    <iframe
+        width="100%"
+        height="250"
+        src="https://www.youtube.com/embed/VIDEO_ID"
+        title="Student Learning Video"
+        allowfullscreen>
+    </iframe>
+</div>
+    
+
+    </section>
+
+    <!-- Student Information -->
+    <section class="students">
+
+        <h2>Student Information</h2>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Semester</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Ali Raza</td>
+                <td>CS</td>
+                <td>4</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Ayesha Khan</td>
+                <td>SE</td>
+                <td>4</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Hassan Shah</td>
+                <td>IT</td>
+                <td>3</td>
+            </tr>
+        </table>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>
+            &copy; 2025 Student Learning Hub.
+            All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
